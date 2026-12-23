@@ -1,0 +1,16 @@
+python-dotenv
+
+# framework/technology for AI agents
+langchain
+langchain-core
+langchain-community
+
+# LLM PROVIDER
+langchain-groq
+# langchain-gemini
+# langchain-openai
+langchain-text-splitters
+
+#vector store
+
+faiss-cpu
