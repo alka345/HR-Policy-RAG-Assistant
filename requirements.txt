@@ -1,16 +1,17 @@
 python-dotenv
 
-# framework/technology for AI agents
+# Framework and technology for AI agents
 langchain
 langchain-core
 langchain-community
 
-# LLM PROVIDER
+# LLM provider
 langchain-groq
 # langchain-gemini
 # langchain-openai
+
+# Text splitters
 langchain-text-splitters
 
-#vector store
-
+# Vector store
 faiss-cpu

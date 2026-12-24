@@ -1,6 +1,7 @@
 COMPANY HR POLICY HANDBOOK
 Acme Corp - Employee Handbook (Demo Document)
 
+<<<<<<< HEAD
 
 
 1.  LEAVE POLICY
@@ -83,3 +84,17 @@ Note: The text has been transcribed from the supplied screenshots. A few
 words at the right edge of the screenshots were cut off; where the
 overlapping screenshots and context made the wording clear, the text has
 been completed.
+=======
+1.Leave POLICY
+All full-time employees are entitled to 20 days of 
+
+2.WORK FROM HOME POLICY
+
+3.PROBATION PERIOD
+
+4.NOTICE PERIOD
+
+5.REIMBURSEMENT POLICY
+
+8.EXIT POLICY
+>>>>>>> origin/main
